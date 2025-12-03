@@ -1,0 +1,133 @@
+<html>
+    <head>
+        <title>
+            Dashboard
+        </title>
+        <style>
+            body{
+                margin: 0%;
+                background-color: rgb(218, 218, 211);
+                
+            }
+           
+            h1{
+                text-align: center;
+                color: aliceblue;
+                padding: 30px;
+                background-color: rgb(81, 152, 237);
+               margin: 0%;
+                
+            }
+            h3{
+                margin-top: 0%;
+                padding-left: 40px;
+            }
+            li{
+                padding:     5px;
+            } 
+            .main{  
+                display: grid;
+                grid-template-columns: 250px 1fr;
+
+            }
+            .one{
+             
+                background-color: rgba(6, 14, 59, 0.944);
+                color: white;
+                height: 100vh;
+                width: 250px;
+                
+
+            }
+            /* div,h3{
+                display: inline-block;
+            } */
+            .two{
+                    display: grid;
+                    grid-template-columns: repeat(4, 1fr);
+                    gap: 20px;
+                    margin-bottom: 30px;
+                    margin-top: 0%
+            }
+            h4{
+                /* display: inline-block; */
+                height: 50px;
+                width: 250px;
+                border: 2px solid black;
+                margin-left: 40px;
+               text-align: center;
+               border-radius: 5%;
+               background-color: aliceblue;
+               border-left : 5px solid blue;
+               
+
+            }
+           
+            .three{
+                display: grid ;
+                grid-template-columns: repeat(3,1fr);
+
+            }
+            .card{
+                height: 50px;
+                width: 250px;
+                border: 2px solid black;
+                margin-left: 40px;
+               text-align: center;
+               border-radius: 5%;
+               margin-top: 20px;
+               background-color: aliceblue;
+            }
+
+
+        </style>
+    </head>
+    <body>
+        <h1>Dashboard Layout</h1>
+        <div class="main">
+            <div class="one"> 
+
+                <h3> Menu  </h3>
+                <ul style="list-style: none;">
+                    <li>Dashboard</li>
+                    <li>Analytics</li>
+                    <li>Reports</li>
+                    <li>Settings</li>
+                </ul> 
+            </div>
+            <div class="main2" >
+
+               <div class="two">  
+
+                <h4>Users: 1200
+                </h4>
+                <h4>Sales: $75,000
+                </h4>
+                <h4>Visitors: 5400
+                </h4>
+                <h4>Bonce Rate: 32%
+                </h4>
+               </div>
+
+
+
+               <div class="three">
+                <div class="card">Card 1 Nested Grid</div>
+                <div class="card">Card 2 Responsive</div>
+                <div class="card">Card 3 Large</div>
+                <div class="card">Card 4 Medium</div>
+                <div class="card">Card 5 Hard UI</div>
+                <div class="card">Card 6 CSS Practice</div>
+              </div>
+
+               
+            </div>
+
+           
+        </div>
+        
+        
+        
+        
+    </body>
+</html>
